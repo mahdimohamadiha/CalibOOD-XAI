@@ -1,0 +1,26 @@
+{
+  "torch_version": "2.11.0+cu130",
+  "torchvision_version": "0.26.0+cu130",
+  "timm_version": "1.0.30",
+  "scipy_version": "1.16.3",
+  "numpy_version": "2.1.3",
+  "cuda_available": true,
+  "gpu_name": "Tesla T4",
+  "seed": 42,
+  "num_masks": 256,
+  "batch_size": 64,
+  "layer_specs": {
+    "resnet50": {
+      "penultimate": "global_pool (avgpool after layer4, D=2048)",
+      "cam_target": "layer4[-1]"
+    },
+    "vit_base_patch16_224": {
+      "penultimate": "norm (CLS token after blocks[-1], D=768)",
+      "cam_target": "blocks[-1].norm1"
+    },
+    "convnext_tiny": {
+      "penultimate": "head.norm (global avg pool after stages[-1], D=768)",
+      "cam_target": "stages[-1].blocks[-1]"
+    }
+  }
+}

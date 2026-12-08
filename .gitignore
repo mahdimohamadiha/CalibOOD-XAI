@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter / Kaggle
+.ipynb_checkpoints/
+
+# Data & Large Archives
+*.zip
+*.tar.gz
+data/
+datasets/
+
+# LaTeX / Private Drafts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS
+.DS_Store
+Thumbs.db
